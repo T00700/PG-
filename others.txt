@@ -3043,6 +3043,7 @@ KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 ShuozhouNewsComprehensiveChannel,rtmp://124.167.237.85:9935/live/xwzh2_sb
 TTVNews,https://live.wcetv.com/hls/master-ttvnews.m3u8
 ViuTV(1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
@@ -3060,6 +3061,7 @@ RTR-PlanetaUS[Geo-blocked],https://stream.smotrim.ru/hls/planeta_rtr_usa/playlis
 SpiritTV[Not24/7],https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 SportsFirstTV,https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 TVSHollywoodHistory(582p),https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+WOXTV,https://www.woxtv.net/senal/woxtv.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
