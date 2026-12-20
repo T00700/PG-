@@ -3394,6 +3394,7 @@ CCTVWorldGeographySD,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 DongguanComprehensiveNewsChannel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 GuangzhouTV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+GuizhouTV(2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 HarbinComprehensiveNewsChannel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 HarbinMovieChannel,https://stream.hrbtv.net/yspd/playlist.m3u8
 HebiNewsChannel[Not24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
@@ -3405,17 +3406,33 @@ YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/ind
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
+ACCNetwork,http://23.237.104.106:8080/USA_ACCN/index.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+BBCAmerica,http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 BritBoxMysteries,https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 ColdCaseFiles[Geo-blocked],https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
 Crunchyroll,https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 DaystarTVEspanol,https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
+DiscoveryScience(UnitedStates),http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+DisneyChannel(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+DisneyJunior(UnitedStates)[Not24/7],https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
+DisneyXD(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 DogtheBountyHunter,https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
 EbonyTVbyLionsgate[Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+ESPN(UnitedStates)[Geo-blocked],http://212.5.144.156:8080/espn/index.m3u8
+ESPNDeportes,http://168.228.194.242:48002/play/a0of/index.m3u8
 F1Channel[Geo-blocked],https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+FX(UnitedStates),http://23.237.104.27:8080/USA_FX/index.m3u8
 GCNAmerica,http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m3u8
+Laff(576p),https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 NationalGeographicWild(UnitedStates),http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+Nickelodeon(UnitedStates),http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 PBSKCET,https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+RTenEspanol,http://168.196.127.137:6001/play/a0a9/index.m3u8
+STARRADIOSHOWTV,https://novacasthd.com/hls/straradioshowtv/index.m3u8
+Starz,http://23.237.104.27:8080/USA_STARZ/index.m3u8
+TCM(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+Willow,https://tvsen5.aynaott.com/willowhd/index.m3u8
 WorldChannelKOCE-TV,https://world.lls.pbs.org/index_720p.m3u8
 
 
@@ -3546,8 +3563,6 @@ https://gh.tryxd.cn/https://raw.githubusercontent.com/MemoryCollection/IPTV/refs
 
 
 https://iptv.b2og.com/txt/fmml_ipv6.txt,#genre#
-
-
 https://m3u.ibert.me/txt/fmml_dv6.txt,#genre#
 https://m3u.ibert.me/txt/o_cn.txt,#genre#
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
