@@ -3375,6 +3375,8 @@ http://xhztv.top/new.txt,#genre#
 
 
 http://aktv.space/live.m3u,#genre#
+
+
 http://xhztv.top/zbc.txt,#genre#
 https://tv.youdu.fan:666/live/,#genre#
 https://szyyds.cn/tv/live/x.txt,#genre#
@@ -6112,6 +6114,7 @@ CCTVStormFootball,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 CCTVTheFirstTheater,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 CCTVWomen'sFashionSD,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 CCTVWorldGeographySD,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+CelestialClassicMovies,http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 GuangzhouTV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 HunanTV(2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
@@ -6121,7 +6124,8 @@ YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/ind
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
-FoxWITI,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
+Bravo(UnitedStates),http://41.205.93.154/BRAVO/index.m3u8
+Fox(UnitedStates)WITI,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
 GCNAmerica,http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m3u8
 LaVozdeJesusHD[Not24/7],https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
 NewK-POP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
